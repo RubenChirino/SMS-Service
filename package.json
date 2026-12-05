@@ -13,11 +13,11 @@
   "dependencies": {
     "express": "^4.17.1",
     "express-handlebars": "^4.0.3",
-    "mongoose": "^5.9.10",
+    "mongoose": "^6.13.13",
     "morgan": "^1.10.0",
     "socket.io": "^2.3.0",
     "timeago.js": "^4.0.2",
-    "twilio": "^3.42.2"
+    "twilio": "^6.4.0"
   },
   "devDependencies": {
     "dotenv": "^8.2.0",
